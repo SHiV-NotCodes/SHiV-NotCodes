@@ -1,4 +1,4 @@
-# Hi, I'm Shiv 👋
+# Hi, I'm Shiv aka Aaditya Verma 👋
 
 💻 Student Developer passionate about Software Development and iOS Development.
 
