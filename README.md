@@ -5,7 +5,7 @@
 🚀 Currently building projects with:
 
 * Python
-* Typescript(used AI for help)
+* Typescript (used AI for help)
 * JavaScript
 * HTML & CSS
 
