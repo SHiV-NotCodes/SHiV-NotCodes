@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Shiv 👋
 
-<!--
-**SHiV-NotCodes/SHiV-NotCodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Student Developer passionate about Software Development and iOS Development.
 
-Here are some ideas to get you started:
+🚀 Currently building projects with:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python
+* Swift & SwiftUI
+* JavaScript
+* HTML & CSS
+
+🌱 Interested in:
+
+* iOS App Development
+* Full-Stack Development
+* AI & Machine Learning
+
+📌 Always learning, building, and improving through real-world projects.
+
+⭐ Feel free to explore my repositories and connect with me!
